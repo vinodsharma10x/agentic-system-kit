@@ -1,8 +1,8 @@
 # Agentic System Kit (founder edition)
 
-A folder of agents, workflows, and skills that acts on your knowledge and runs work across your tools. It turns your AI Brain into an operating system for your business: agents do the next step, workflows run while you sleep, and skills execute across Slack, email, and docs. Built for founders and operators who are tired of being the runtime for their own company.
+A folder of agents, workflows, and skills that acts on your knowledge and runs work across your tools. It is an operating system for your business: an Agentic Brain that remembers everything, plus agents that do the next step, workflows that run while you sleep, and skills that execute across Slack, email, and docs. Built for founders and operators who are tired of being the runtime for their own company.
 
-This is the **action layer**. It runs on your AI Brain, the free memory foundation. If you have not set that up yet, start with the [AI Brain Kit](https://github.com/vinodsharma10x/ai-brain-kit), then come back and make it act.
+This is the **complete kit**. The Agentic Brain, the memory layer that captures and remembers what your business runs on, is included, so there is nothing separate to install. Just want the brain on its own? The [Agentic Brain Kit](https://github.com/vinodsharma10x/agentic-brain-kit) is the free, brain-only version.
 
 This is a system, not an app. No cloud, no database, no account. Everything runs on your own machine, with your keys, under your control. You open this folder in Claude Code (or Codex) and start talking.
 
